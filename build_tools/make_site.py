@@ -34,7 +34,7 @@ def page(fname, title, desc, body, base=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {base}<title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
-<meta name="theme-color" content="#0a1633">
+<meta name="theme-color" content="#060d24">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(full_title)}">
@@ -135,7 +135,7 @@ def career():
 def honours():
     icons = [STAR, BAND, CUP]
     return '<div class="honours">' + "".join(
-        f'<div class="honour{" first" if i == 0 else ""}"><div class="icon">{icons[i % 3]}</div><div><h3>{e(h["title"])}</h3><p>{e(h["detail"])}</p></div></div>'
+        f'<div class="honour{" first" if i == 0 else (" last" if i == 2 else "")}"><div class="icon">{icons[i % 3]}</div><div><h3>{e(h["title"])}</h3><p>{e(h["detail"])}</p></div></div>'
         for i, h in enumerate(C["honours"])) + "</div>"
 
 
@@ -238,16 +238,16 @@ page("index.html", "", f"{P['name']}, {C['summary']} Highlights, profile, stats 
 
 # ---------------- PROFILE ----------------
 pitch = """<svg viewBox="0 0 600 390" role="img" aria-label="Position map: center midfield, box to box">
-  <rect x="0" y="0" width="600" height="390" fill="#2f7d45"/>
-  <g fill="none" stroke="#ffffff" stroke-opacity=".85" stroke-width="2">
+  <rect x="0" y="0" width="600" height="390" fill="#0b1a44"/>
+  <g fill="none" stroke="#9fd0ff" stroke-opacity=".7" stroke-width="2">
     <rect x="15" y="15" width="570" height="360"/><line x1="300" y1="15" x2="300" y2="375"/><circle cx="300" cy="195" r="52"/>
     <rect x="15" y="105" width="85" height="180"/><rect x="500" y="105" width="85" height="180"/>
     <rect x="15" y="155" width="32" height="80"/><rect x="553" y="155" width="32" height="80"/>
   </g>
-  <rect x="160" y="110" width="280" height="170" fill="#ffffff" fill-opacity=".14" stroke="#ffffff" stroke-dasharray="6 6" stroke-opacity=".7"/>
+  <rect x="160" y="110" width="280" height="170" fill="#4a9be0" fill-opacity=".18" stroke="#4a9be0" stroke-dasharray="6 6" stroke-opacity=".7"/>
   <g stroke="#ffffff" stroke-width="3" fill="none"><path d="M276 195H150"/><path d="M324 195H450"/></g>
   <path d="M150 187l-14 8 14 8z M450 187l14 8-14 8z" fill="#ffffff"/>
-  <circle cx="300" cy="195" r="24" fill="#d22630" stroke="#ffffff" stroke-width="3"/>
+  <circle cx="300" cy="195" r="24" fill="#e8262f" stroke="#ffffff" stroke-width="3"/>
   <text x="300" y="203" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#ffffff">CM</text>
   <text x="160" y="300" font-family="Arial, sans-serif" font-size="14" fill="#ffffff">Main area of play</text>
 </svg>"""
