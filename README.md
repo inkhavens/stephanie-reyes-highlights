@@ -1,7 +1,16 @@
-# Stephanie Reyes | Center Midfield Highlights
+# Stephanie Reyes | Player website
 
-Watch the highlight video: https://inkhavens.github.io/stephanie-reyes-highlights/
+Live site: https://inkhavens.github.io/stephanie-reyes-highlights/
 
-Download the full quality MP4 from the [latest release](https://github.com/inkhavens/stephanie-reyes-highlights/releases/latest).
+Center midfielder and team captain at i2i International Soccer Academy, Player of the Year 2025.
 
-Center Midfield. Player of the Year 2025. Team Captain.
+## How the site is built
+
+* `content/content.json` holds all the text, stats, clubs, news, photos and video sections.
+* `build_tools/make_site.py` turns that file into the plain HTML pages. Run `python build_tools/make_site.py` after any change.
+* `assets/css/site.css` is the only stylesheet. `assets/js/site.js` only adds the video section jumps, the photo viewer and the contact form email. Every page works with scripts turned off.
+
+## Downloads
+
+* Full quality highlight video (1080p): release v1, `Stephanie_Reyes_Highlights_Full_1080p.mp4`
+* CV: `assets/docs/Stephanie_Reyes_CV.pdf` and `.jpg`

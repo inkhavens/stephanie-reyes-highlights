@@ -1,0 +1,88 @@
+{
+  "player": {
+    "name": "Stephanie Reyes",
+    "position": "Center Midfield",
+    "role": "Box to box",
+    "club": "i2i International Soccer Academy",
+    "location": "Newcastle, England",
+    "nationality": "Mexican and American",
+    "languages": "English and Spanish",
+    "email": "stephnreyes@gmail.com",
+    "whatsapp": "+1 702 686 7783",
+    "whatsappLink": "https://wa.me/17026867783",
+    "video": "Stephanie_Reyes_Highlights.mp4",
+    "poster": "poster.jpg",
+    "fullDownload": "https://github.com/inkhavens/stephanie-reyes-highlights/releases/download/v1/Stephanie_Reyes_Highlights_Full_1080p.mp4",
+    "cvPdf": "assets/docs/Stephanie_Reyes_CV.pdf",
+    "cvJpg": "assets/docs/Stephanie_Reyes_CV.jpg"
+  },
+  "summary": "Box to box center midfielder, team captain and Player of the Year 2025 at i2i International Soccer Academy in England.",
+  "bio": [
+    "Stephanie is a box to box center midfielder and team captain at i2i International Soccer Academy in Newcastle, England, where she was named Player of the Year 2025.",
+    "Comfortable on both feet, she links play from deep, drives forward with the ball, arrives in the box to finish chances and works relentlessly to win the ball back. A vocal leader with academy, varsity and university level experience across the USA and England, she is ready for her next challenge."
+  ],
+  "honours": [
+    { "title": "Player of the Year", "detail": "i2i International Soccer Academy, 2025" },
+    { "title": "Team Captain", "detail": "i2i International Soccer Academy" },
+    { "title": "BUCS Northern Conference", "detail": "Finals champions" }
+  ],
+  "stats": [
+    { "value": "6.3", "unit": "mi", "label": "Average distance per 90", "note": "10.1 km" },
+    { "value": "17.1", "unit": "mph", "label": "Top speed", "note": "27.5 km/h" },
+    { "value": "24", "unit": "", "label": "Clips in the highlight reel", "note": "Shooting, passing, defending" },
+    { "value": "2", "unit": "", "label": "Nationalities", "note": "Mexico and USA" }
+  ],
+  "statsNote": "Distance and speed from GPS tracked matches.",
+  "seasons": [
+    { "season": "2025/26", "club": "i2i International Soccer Academy", "apps": null, "goals": null, "assists": null, "minutes": null },
+    { "season": "2024/25", "club": "i2i International Soccer Academy", "apps": null, "goals": null, "assists": null, "minutes": null }
+  ],
+  "attributes": [],
+  "clubs": [
+    { "name": "i2i International Soccer Academy", "years": "2022 to present", "league": "NERWFL and BUCS", "country": "England", "logo": "assets/img/logos/i2i_logo_white.webp", "current": true, "notes": "Team captain. Player of the Year 2025." },
+    { "name": "Palo Verde High School", "years": "2021 to 2022", "league": "Varsity", "country": "USA", "logo": "assets/img/logos/logo_palo_verde.webp" },
+    { "name": "Albion SC Las Vegas", "years": "2020 to 2022", "league": "Girls Academy League", "country": "USA", "logo": "assets/img/logos/logo_albion.webp" },
+    { "name": "Las Vegas Sports Academy", "years": "2017 to 2020", "league": "National League", "country": "USA", "logo": "assets/img/logos/logo_lvsa.webp" }
+  ],
+  "skills": [
+    { "name": "Vision and passing range", "text": "Switches play and finds runners between the lines." },
+    { "name": "Ball carrying", "text": "Drives through midfield to break pressure." },
+    { "name": "Finishing from midfield", "text": "Arrives late in the box to shoot." },
+    { "name": "Pressing and ball winning", "text": "Wins the ball back high and quickly." },
+    { "name": "Two footed", "text": "Right footed and comfortable with her left." },
+    { "name": "Leadership", "text": "Captain who organises the team and drives standards." }
+  ],
+  "languageList": [
+    { "name": "English", "level": "Fluent" },
+    { "name": "Spanish", "level": "Conversational" }
+  ],
+  "chapters": [
+    { "t": 0, "label": "Intro" },
+    { "t": 11, "label": "Top plays" },
+    { "t": 57.9, "label": "Finishing" },
+    { "t": 104.7, "label": "Playmaking" },
+    { "t": 198.5, "label": "Defending" }
+  ],
+  "clips": [],
+  "news": [
+    { "date": "December 2026", "tag": "Video", "title": "New highlight reel released", "text": "Twenty four clips of shooting, passing and defending from the season, with every clip tracked so you can follow Stephanie the whole way.", "link": "highlights.html", "image": "assets/img/gallery/dribble_s.webp" },
+    { "date": "2025", "tag": "Award", "title": "Named Player of the Year", "text": "Stephanie was named Player of the Year 2025 at i2i International Soccer Academy while captaining the side.", "link": "stats.html", "image": "assets/img/gallery/trophy_s.webp" }
+  ],
+  "gallery": [
+    { "key": "sunset", "caption": "Training under a Newcastle sunset" },
+    { "key": "trophy", "caption": "BUCS Northern Conference Finals champions" },
+    { "key": "dribble", "caption": "Driving forward with the captain armband" },
+    { "key": "pass", "caption": "Switching play" },
+    { "key": "strike", "caption": "Striking from distance" },
+    { "key": "carry", "caption": "Carrying the ball past pressure" },
+    { "key": "scan", "caption": "Scanning before receiving" },
+    { "key": "close", "caption": "Close control in tight spaces" },
+    { "key": "run", "caption": "Breaking forward with the ball" },
+    { "key": "shot", "caption": "Arriving to shoot" },
+    { "key": "drive", "caption": "Leading from midfield" },
+    { "key": "vision", "caption": "Head up, picking the pass" },
+    { "key": "passing", "caption": "Playing out from the middle" },
+    { "key": "press", "caption": "Pressing to win it back" },
+    { "key": "touch", "caption": "First touch in training" }
+  ]
+}
