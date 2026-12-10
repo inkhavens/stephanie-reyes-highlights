@@ -1,10 +1,41 @@
-/* Small helpers only. Every page works without this file. */
+/* Small helpers. Every page works without this file. */
 (function () {
   "use strict";
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* Gentle fade in as sections reach the screen */
+  var items = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window && !reduce) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("in");
+        io.unobserve(en.target);
+        var nums = en.target.querySelectorAll("[data-count]");
+        for (var i = 0; i < nums.length; i++) countUp(nums[i]);
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
+    for (var r = 0; r < items.length; r++) io.observe(items[r]);
+  } else {
+    for (var s = 0; s < items.length; s++) items[s].classList.add("in");
+  }
+
+  function countUp(el) {
+    var end = parseFloat(el.getAttribute("data-count"));
+    var dec = (el.getAttribute("data-count").split(".")[1] || "").length;
+    var start = null, dur = 1200;
+    function step(t) {
+      if (start === null) start = t;
+      var p = Math.min((t - start) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = (end * e).toFixed(dec);
+      if (p < 1) requestAnimationFrame(step); else el.textContent = el.getAttribute("data-count");
+    }
+    requestAnimationFrame(step);
+  }
 
   /* Video section links jump inside the video on the same page */
   var video = document.querySelector("[data-video]");
-  var links = document.querySelectorAll(".chapters a[data-t]");
+  var links = document.querySelectorAll("[data-t]");
   if (video && links.length) {
     var times = [];
     for (var i = 0; i < links.length; i++) {
@@ -37,7 +68,7 @@
       idx = (n + photos.length) % photos.length;
       img.src = photos[idx].getAttribute("href");
       img.alt = photos[idx].getAttribute("data-caption") || "";
-      cap.textContent = (idx + 1) + " of " + photos.length + "   " + (photos[idx].getAttribute("data-caption") || "");
+      cap.textContent = (idx + 1) + " / " + photos.length + "    " + (photos[idx].getAttribute("data-caption") || "");
     };
     var close = function () { box.classList.remove("open"); document.body.style.overflow = ""; };
     for (var m = 0; m < photos.length; m++) {
@@ -64,7 +95,7 @@
       ev.preventDefault();
       var v = function (n) { return (form.elements[n] && form.elements[n].value) || ""; };
       var subject = "Enquiry for Stephanie Reyes" + (v("org") ? " from " + v("org") : "");
-      var body = "Name: " + v("name") + "\nClub or school: " + v("org") + "\nEmail: " + v("email") + "\n\n" + v("message");
+      var body = "Name: " + v("name") + "\nClub or organisation: " + v("org") + "\nEmail: " + v("email") + "\n\n" + v("message");
       window.location.href = form.getAttribute("action") + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
     });
   }
